@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JIMIN KO — 2D Designer</title>
+<link href="https://fonts.googleapis.com/css2?family=Alata&family=Nanum+Gothic:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: #fff;
+    color: #303030;
+    font-family: 'Nanum Gothic', sans-serif;
+    font-weight: 400;
+  }
+
+  /* ── FADE IN ── */
+  @keyframes fadeDown {
+    from { opacity: 0; transform: translateY(-14px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  .fade {
+    opacity: 0;
+    animation: fadeDown 0.7s ease forwards;
+  }
+  .fade-1 { animation-delay: 0.1s; }
+  .fade-2 { animation-delay: 0.4s; }
+  .fade-3 { animation-delay: 0.7s; }
+  .fade-4 { animation-delay: 1.0s; }
+  .fade-5 { animation-delay: 1.3s; }
+
+  /* ── HEADER ── */
+  header {
+    padding: 80px 20px 16px;
+    text-align: center;
+  }
+
+  .header-name {
+    font-family: 'Alata', sans-serif;
+    font-size: 2.6rem;
+    letter-spacing: 0.12em;
+    color: #303030;
+    margin-bottom: 10px;
+  }
+
+  .header-title {
+    font-family: 'Alata', sans-serif;
+    font-size: 0.95rem;
+    letter-spacing: 0.18em;
+    color: #303030;
+    margin-bottom: 40px;
+  }
+
+  /* ── BIO ── */
+  .bio {
+    text-align: center;
+    padding: 0 20px;
+    color: #8f8f8f;
+    font-family: 'Nanum Gothic', sans-serif;
+    font-weight: 400;
+    font-size: 0.92rem;
+    line-height: 1.5;
+  }
+
+  .bio p { margin-bottom: 3px; }
+
+  /* ── THUMBNAIL ── */
+  .thumbnail-wrap {
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px 0;
+  }
+
+  .thumbnail-wrap img {
+    display: block;
+  }
+
+  /* ── DIVIDER ── */
+  .divider {
+    width: 30px;
+    height: 1px;
+    background: #ddd;
+    margin: 28px auto;
+  }
+
+  /* ── CREDITS ── */
+  .credits {
+    text-align: center;
+    padding: 0 20px 20px;
+    color: #8f8f8f;
+    font-family: 'Nanum Gothic', sans-serif;
+    font-weight: 400;
+    font-size: 0.88rem;
+    line-height: 2;
+  }
+
+  .credits .credits-title {
+    font-size: 0.8rem;
+    letter-spacing: 0.1em;
+    color: #bbb;
+    margin-bottom: 10px;
+  }
+
+  /* ── GALLERY ── */
+  .gallery {
+    padding: 20px 20px 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .gallery img {
+    max-width: 1400px;
+    width: 100%;
+    display: block;
+  }
+
+  /* ── FOOTER ── */
+  .footer {
+    text-align: center;
+    padding: 60px 20px 120px;
+    border-top: 0.5px solid #eee;
+  }
+
+  .footer-img-wrap {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 28px;
+  }
+
+  .footer-img-wrap img {
+    width: 450px;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+  }
+
+  .footer-name {
+    font-family: 'Alata', sans-serif;
+    font-size: 2.6rem;
+    letter-spacing: 0.12em;
+    color: #303030;
+    margin-bottom: 16px;
+  }
+
+  .footer-contact {
+    font-family: 'Nanum Gothic', sans-serif;
+    font-weight: 400;
+    font-size: 0.88rem;
+    color: #8f8f8f;
+    line-height: 2;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1 class="header-name fade fade-1">JIMIN KO</h1>
+  <p class="header-title fade fade-2">2d designer</p>
+  <div class="bio fade fade-3">
+    <p>경력 6년차의 캐릭터 원화, 일러스트 외주 경력을 가진 디자이너입니다.</p>
+    <p>AI 를 활용한 일러스트와 함께 다양한 화풍을 맞춤형으로 제작 가능합니다.</p>
+  </div>
+</header>
+
+<div class="thumbnail-wrap fade fade-4">
+  <img src="thumbnail.jpg" alt="thumbnail">
+</div>
+
+<div class="divider fade fade-5"></div>
+
+<div class="credits fade fade-5">
+  <p class="credits-title">— 외주 이력 —</p>
+  <p>&lt;드래곤플라이트 킹덤&gt;(가제) 캐릭터 일러스트 6종 참여</p>
+  <p>&lt;레벨업게임즈&gt; 머신건키우기 타이틀 일러스트 제작</p>
+  <p>그 외 다수 게임 외주 개발 제작</p>
+</div>
+
+<div class="gallery">
+  <img src="1.jpg" alt="작품 1">
+  <img src="2.jpg" alt="작품 2">
+  <img src="3.jpg" alt="작품 3">
+  <img src="4.jpg" alt="작품 4">
+  <img src="5.png" alt="작품 5">
+  <img src="6.png" alt="작품 6">
+  <img src="7.jpg" alt="작품 7">
+  <img src="8.jpg" alt="작품 8">
+  <img src="9.jpg" alt="작품 9">
+  <img src="10.jpg" alt="작품 10">
+  <img src="11.jpg" alt="작품 11">
+  <img src="12.jpg" alt="작품 12">
+  <img src="13.jpg" alt="작품 13">
+  <img src="14.jpg" alt="작품 14">
+  <img src="15.jpg" alt="작품 15">
+</div>
+
+<div class="footer">
+  <div class="footer-img-wrap">
+    <img src="16.png" alt="프로필">
+  </div>
+  <p class="footer-name">JIMIN KO</p>
+  <div class="footer-contact">
+    <p>kjmin_mindy@naver.com</p>
+    <p>010-3090-9349</p>
+  </div>
+</div>
+
+</body>
+</html>
